@@ -9,7 +9,6 @@ import {
   Blogs,
   Contact,
   ILove,
-  Quotes,
 } from "./_components";
 
 import RepeatSeparator from "@/components/ui/repeat-separator";
@@ -41,8 +40,6 @@ export default function Home() {
       <Blogs />
       <RepeatSeparator />
       <Contact />
-      <RepeatSeparator />
-      <Quotes />
       <RepeatSeparator />
     </main>
   );
