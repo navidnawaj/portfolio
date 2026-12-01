@@ -159,7 +159,7 @@ export async function POST(req: Request) {
     // 4. Send transactional confirmation email via Resend with BCC to site owner
     const resend = new Resend(resendApiKey);
     const { data, error } = await resend.emails.send({
-      from: "Navid Nawaj <no-reply@navidnawaj.com>",
+      from: "Navid Nawaj <no-reply@mail.navidnawaj.com>",
       to: sender_email,
       bcc: ["contact@navidnawaj.com"],
       replyTo: "contact@navidnawaj.com",
