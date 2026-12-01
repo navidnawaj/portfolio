@@ -11,8 +11,8 @@ export const SITE_CONFIG = {
     "Web Developer with 6+ years of experience building modern web applications, Shopify & WordPress e-commerce solutions, and PyTorch deep learning systems.",
   shortDescription:
     "Web Developer & ML Researcher building scalable web apps, Shopify storefronts, and deep learning systems.",
-  url: "https://navidnawaj.com",
-  domain: "navidnawaj.com",
+  url: "https://www.navidnawaj.com",
+  domain: "www.navidnawaj.com",
   locale: "en_US",
   language: "en",
   themeColor: "#0a0a0a",

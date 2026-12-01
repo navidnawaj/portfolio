@@ -2,7 +2,7 @@ const BASE_EMAIL_VARIABLES = {
   name: "Navid Nawaj",
   firstName: "Navid",
   lastName: "Nawaj",
-  baseURL: "https://navidnawaj.com",
+  baseURL: "https://www.navidnawaj.com",
   email: "contact@navidnawaj.com",
 };
 
