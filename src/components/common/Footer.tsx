@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { PERSONAL_INFO, SOCIALS, mainNav, moreNav } from "@/constant";
-import { FooterWarpText } from "./FooterWarpText";
 
 const Footer = () => {
   const allNavLinks = [...mainNav, ...moreNav];
@@ -75,13 +74,6 @@ const Footer = () => {
             </nav>
           </div>
         </div>
-      </div>
-
-      {/* ------------------------------------------------------------- */}
-      {/* PART 2: Brand Signature (First Name 50%, Last Name 100%)      */}
-      {/* ------------------------------------------------------------- */}
-      <div className="relative border-t border-border">
-        <FooterWarpText />
       </div>
 
       {/* ------------------------------------------------------------- */}
