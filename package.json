@@ -19,6 +19,7 @@
     "@sanity/code-input": "^7.3.8",
     "@sanity/image-url": "2",
     "@sanity/vision": "5",
+    "@vercel/analytics": "^2.0.1",
     "class-variance-authority": "^0.7.1",
     "cmdk": "^1.1.1",
     "cn": "^0.3.0",
