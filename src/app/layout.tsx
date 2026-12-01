@@ -10,6 +10,7 @@ import {
   getWebSiteJsonLd,
 } from "@/constant";
 import { JsonLd } from "@/components/common";
+import { Analytics } from "@vercel/analytics/next";
 
 export const viewport: Viewport = {
   themeColor: [
@@ -123,6 +124,7 @@ export default function MainLayout({
         <JsonLd data={globalJsonLd} />
       </head>
       {children}
+      <Analytics />
     </html>
   );
 }
