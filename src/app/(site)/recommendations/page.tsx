@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { Container, PageNav, JsonLd } from "@/components/common";
 
 import RepeatSeparator from "@/components/ui/repeat-separator";
-import { getGoatGames, getAllBooks } from "@/sanity/lib/queries";
-import { GamesSection, BooksSection } from "./_components";
+import { getGoatGames } from "@/sanity/lib/queries";
+import { GamesSection } from "./_components";
 import {
   PAGE_SEO,
   createPageMetadata,
@@ -15,8 +15,7 @@ import {
 export const metadata: Metadata = createPageMetadata(PAGE_SEO.recommendations);
 
 export default async function RecommendationsPage() {
-  // Parallel server-side data fetching to eliminate waterfalls
-  const [goatGames, books] = await Promise.all([getGoatGames(), getAllBooks()]);
+  const goatGames = await getGoatGames();
 
   const jsonLd = [
     getCollectionPageJsonLd(
@@ -33,27 +32,16 @@ export default async function RecommendationsPage() {
   return (
     <div className="min-h-screen">
       <JsonLd data={jsonLd} />
-      {/* Top Breadcrumb Navigation */}
       <PageNav
         items={[{ label: "Home", href: "/" }, { label: "Recommendations" }]}
       />
 
-      {/* Repeating separator line */}
       <RepeatSeparator />
 
-      <h1 className="sr-only">Recommendations - Games & Books</h1>
+      <h1 className="sr-only">Recommendations - Games</h1>
 
-      {/* Section 1: Curated Games (GOAT Tier Carousel) */}
       <Container id="games-recommendations">
         <GamesSection games={goatGames} />
-      </Container>
-
-      {/* Divider Separator */}
-      <RepeatSeparator />
-
-      {/* Section 2: Recommended Books (Portrait Bento Grid) */}
-      <Container id="books-recommendations">
-        <BooksSection books={books} />
       </Container>
     </div>
   );

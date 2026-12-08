@@ -81,7 +81,6 @@ export const moreNav: NavItem[] = [
 
 export const recommendationsNav: NavItem[] = [
   { label: "Games", href: "/recommendations/games", type: "route" },
-  { label: "Books", href: "/recommendations/books", type: "route" },
 ] satisfies NavItem[];
 
 export const homeSections: NavItem[] = [

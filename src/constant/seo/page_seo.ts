@@ -100,17 +100,16 @@ export const PAGE_SEO: Record<string, PageSeoConfig> = {
     category: "Resources",
   },
   recommendations: {
-    title: "Recommendations - Games & Books",
+    title: "Recommendations - Games",
     description:
-      "Handpicked video games and books curated by Navid Nawaj.",
+      "Handpicked video games curated by Navid Nawaj.",
     path: "/recommendations",
     keywords: [
       "Navid Nawaj Recommendations",
-      "Developer Books",
       "Video Games",
-      "Curated Reading List",
+      "Favorite Video Games",
     ],
-    category: "Entertainment & Literature",
+    category: "Entertainment",
   },
   recommendationsGames: {
     title: "Video Game Archive & Rankings",
