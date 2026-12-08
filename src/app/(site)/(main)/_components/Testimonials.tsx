@@ -5,7 +5,18 @@ import {
   TESTIMONIALS_ROW_2,
   type TestimonialItem,
 } from "@/constant/testimonials";
+import { getAllReviews } from "@/sanity/lib/queries";
 import { cn } from "@/lib/utils";
+
+interface ReviewCardItem {
+  id: string;
+  authorName: string;
+  authorBio?: string | null;
+  platform: "Fiverr" | "Upwork" | "Direct";
+  quote: string;
+  avatarUrl?: string | null;
+  url?: string | null;
+}
 
 function VerifiedBadge() {
   return (
@@ -24,13 +35,15 @@ function VerifiedBadge() {
   );
 }
 
-function TestimonialCard({ item }: { item: TestimonialItem }) {
+function TestimonialCard({ item }: { item: ReviewCardItem }) {
   const initials = item.authorName
     .split(" ")
     .map((w) => w[0])
     .join("")
     .slice(0, 2)
     .toUpperCase();
+
+  const subtitle = item.authorBio || `${item.platform} Client`;
 
   return (
     <figure className="flex h-full w-72 shrink-0 flex-col border-r border-border transition-colors hover:bg-muted/40 sm:w-80">
@@ -39,33 +52,97 @@ function TestimonialCard({ item }: { item: TestimonialItem }) {
       </blockquote>
 
       <figcaption className="grid grid-cols-[auto_1fr] grid-rows-2 items-center gap-x-3 border-t border-dashed border-border px-4 py-3">
-        <div
-          className={cn(
-            "row-span-2 flex size-8 shrink-0 items-center justify-center rounded-full font-mono text-xs font-semibold ring-1 ring-inset ring-black/10 dark:ring-white/15",
-            item.platform === "Fiverr"
-              ? "bg-[#1DBF73]/15 text-[#1DBF73]"
-              : "bg-[#14A800]/15 text-[#14A800]",
-          )}
-        >
-          {initials}
-        </div>
+        {item.avatarUrl ? (
+          <img
+            src={item.avatarUrl}
+            alt={item.authorName}
+            className="row-span-2 size-8 shrink-0 rounded-full object-cover ring-1 ring-inset ring-black/10 dark:ring-white/15"
+          />
+        ) : (
+          <div
+            className={cn(
+              "row-span-2 flex size-8 shrink-0 items-center justify-center rounded-full font-mono text-xs font-semibold ring-1 ring-inset ring-black/10 dark:ring-white/15",
+              item.platform === "Fiverr"
+                ? "bg-[#1DBF73]/15 text-[#1DBF73]"
+                : item.platform === "Upwork"
+                  ? "bg-[#14A800]/15 text-[#14A800]"
+                  : "bg-muted text-foreground",
+            )}
+          >
+            {initials}
+          </div>
+        )}
 
         <div className="truncate text-sm font-semibold leading-4 text-foreground">
-          {item.authorName}
+          {item.url ? (
+            <a
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-2 hover:underline"
+            >
+              {item.authorName}
+            </a>
+          ) : (
+            item.authorName
+          )}
           <VerifiedBadge />
         </div>
 
         <div className="truncate text-xs leading-4 text-muted-foreground">
-          {item.authorBio}
+          {subtitle}
         </div>
       </figcaption>
     </figure>
   );
 }
 
-const Testimonials = () => {
+const mapFallback = (items: TestimonialItem[]): ReviewCardItem[] =>
+  items.map((item) => ({ ...item }));
+
+const Testimonials = async () => {
+  const sanityReviews = await getAllReviews().catch(() => []);
+
+  let row1: ReviewCardItem[];
+  let row2: ReviewCardItem[];
+
+  if (sanityReviews.length > 0) {
+    const mapped: (ReviewCardItem & { row?: number | null })[] =
+      sanityReviews.map((r) => ({
+        id: r._id,
+        authorName: r.authorName,
+        authorBio: r.authorBio,
+        platform: r.platform || "Fiverr",
+        quote: r.quote,
+        avatarUrl: r.avatarUrl,
+        url: r.url,
+        row: r.row,
+      }));
+
+    const explicit1 = mapped.filter((r) => r.row !== 2);
+    const explicit2 = mapped.filter((r) => r.row === 2);
+
+    if (explicit1.length > 0 && explicit2.length > 0) {
+      row1 = explicit1;
+      row2 = explicit2;
+    } else if (mapped.length > 1) {
+      const mid = Math.ceil(mapped.length / 2);
+      row1 = mapped.slice(0, mid);
+      row2 = mapped.slice(mid);
+    } else {
+      row1 = mapped;
+      row2 = [];
+    }
+  } else {
+    row1 = mapFallback(TESTIMONIALS_ROW_1);
+    row2 = mapFallback(TESTIMONIALS_ROW_2);
+  }
+
   return (
-    <Container id="testimonials" className="px-0 sm:px-0 lg:px-0 pb-0 sm:pb-0 lg:pb-0">
+    <Container
+      id="testimonials"
+      className="px-0 sm:px-0 lg:px-0 pb-0 sm:pb-0 lg:pb-0"
+    >
       <div className="px-2 sm:px-4 lg:px-6 pt-2 sm:pt-4 lg:pt-6">
         <Title heading="Client Reviews" />
       </div>
@@ -75,22 +152,26 @@ const Testimonials = () => {
         <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-background to-transparent" />
 
         <Marquee pauseOnHover className="p-0 [--duration:35s] [--gap:0px]">
-          {TESTIMONIALS_ROW_1.map((item) => (
+          {row1.map((item) => (
             <TestimonialCard key={item.id} item={item} />
           ))}
         </Marquee>
 
-        <div className="h-3 border-y border-border bg-muted/20" />
+        {row2.length > 0 && (
+          <>
+            <div className="h-3 border-y border-border bg-muted/20" />
 
-        <Marquee
-          reverse
-          pauseOnHover
-          className="p-0 [--duration:35s] [--gap:0px]"
-        >
-          {TESTIMONIALS_ROW_2.map((item) => (
-            <TestimonialCard key={item.id} item={item} />
-          ))}
-        </Marquee>
+            <Marquee
+              reverse
+              pauseOnHover
+              className="p-0 [--duration:35s] [--gap:0px]"
+            >
+              {row2.map((item) => (
+                <TestimonialCard key={item.id} item={item} />
+              ))}
+            </Marquee>
+          </>
+        )}
       </div>
     </Container>
   );

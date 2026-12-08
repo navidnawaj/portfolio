@@ -2,6 +2,7 @@ import type { StructureResolver } from "sanity/structure";
 import { DocumentTextIcon } from "@sanity/icons/DocumentText";
 import { RocketIcon } from "@sanity/icons/Rocket";
 import { LockIcon } from "@sanity/icons/Lock";
+import { CommentIcon } from "@sanity/icons/Comment";
 import { JoystickIcon } from "@sanity/icons/Joystick";
 import { StarIcon } from "@sanity/icons/Star";
 
@@ -12,6 +13,7 @@ export const structure: StructureResolver = (S) =>
     .items([
       S.documentTypeListItem("project").title("Projects").icon(RocketIcon),
       S.documentTypeListItem("post").title("Blogs").icon(DocumentTextIcon),
+      S.documentTypeListItem("review").title("Client Reviews").icon(CommentIcon),
       S.documentTypeListItem("secret").title("Secrets").icon(LockIcon),
       S.divider(),
       S.listItem()
@@ -30,6 +32,7 @@ export const structure: StructureResolver = (S) =>
           ![
             "project",
             "post",
+            "review",
             "secret",
             "game",
           ].includes(listItem.getId() || ""),

@@ -9,7 +9,7 @@ import { FaGithub } from "react-icons/fa6";
 import { MobileNav } from "../misc/MobileNav";
 import { CommandMenu } from "@/components/misc/CommandMenu";
 import { Button } from "@/components/ui/button";
-import { PERSONAL_INFO, SITE_CONFIG, type NavItem } from "@/constant";
+import { PERSONAL_INFO, type NavItem } from "@/constant";
 import { useIsMac } from "@/hooks/useIsMac";
 import { useCommand } from "@/hooks/useCommand";
 
@@ -88,7 +88,7 @@ export const NavbarClient = ({
                   size="icon-sm"
                   render={
                     <a
-                      href={SITE_CONFIG.githubUrl}
+                      href="https://github.com/navidnawaj/portfolio"
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="GitHub"
