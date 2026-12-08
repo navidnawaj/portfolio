@@ -132,8 +132,12 @@ const Overview = () => {
           <IntroItemContent>
             Web Developer &amp; ML Researcher{" "}
             <span className="text-muted-foreground">at</span>{" "}
-            <IntroItemLink href={PERSONAL_INFO.currentProfession.website}>
-              @{PERSONAL_INFO.currentProfession.company}
+            <IntroItemLink href="https://www.fiverr.com/navid_nawaj">
+              @Fiverr
+            </IntroItemLink>{" "}
+            <span className="text-muted-foreground">&amp;</span>{" "}
+            <IntroItemLink href="https://www.upwork.com/freelancers/~0127ee350b6b2a074e?mp_source=share">
+              @Upwork
             </IntroItemLink>
           </IntroItemContent>
         </IntroItem>
