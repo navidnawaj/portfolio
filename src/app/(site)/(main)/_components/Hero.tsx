@@ -64,7 +64,7 @@ const CTA = () => {
       <Button
         className="py-2"
         nativeButton={false}
-        render={<a href="#contact" />}
+        render={<Link href="/contact" />}
       >
         Contact Me
       </Button>
