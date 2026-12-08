@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 
 import {
   Hero,
+  Overview,
+  SocialLinks,
   About,
   Skills,
   Experience,
@@ -26,6 +28,10 @@ export default function Home() {
       <JsonLd data={profileJsonLd} />
       <TopBanner />
       <Hero />
+      <RepeatSeparator />
+      <Overview />
+      <RepeatSeparator />
+      <SocialLinks />
       <RepeatSeparator />
       <About />
       <RepeatSeparator />
