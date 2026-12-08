@@ -93,8 +93,7 @@ export async function GET() {
     lines.push(`- [Blogs](${SITE_CONFIG.url}/blogs): Technical breakdowns on AI engineering and systems design`);
     lines.push(`- [Resume](${SITE_CONFIG.url}/resume): Interactive CV, verifiable background, and PDF download`);
     lines.push(`- [Contact](${SITE_CONFIG.url}/contact): Get in touch for engineering consulting and roles`);
-    lines.push(`- [Recommendations](${SITE_CONFIG.url}/recommendations): Curated books and transformative video games`);
-    lines.push(`- [Bookmarks](${SITE_CONFIG.url}/bookmarks): High-signal developer utilities and research`);
+    lines.push(`- [Recommendations](${SITE_CONFIG.url}/recommendations): Curated video games`);
     lines.push(`- [Full LLM Context](${SITE_CONFIG.url}/llms-full.txt): Comprehensive deep context for LLMs`);
 
     const content = lines.join("\n");

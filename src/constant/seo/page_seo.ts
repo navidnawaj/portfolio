@@ -86,19 +86,6 @@ export const PAGE_SEO: Record<string, PageSeoConfig> = {
     ogType: "profile",
     category: "Resume",
   },
-  bookmarks: {
-    title: "Curated Web Bookmarks & Resources",
-    description:
-      "A curated list of developer tools, ML research papers, UI inspiration, and engineering essays, picked by Navid Nawaj.",
-    path: "/bookmarks",
-    keywords: [
-      "Navid Nawaj Bookmarks",
-      "Developer Resources",
-      "Web Development Tools",
-      "Machine Learning Resources",
-    ],
-    category: "Resources",
-  },
   recommendations: {
     title: "Recommendations - Games",
     description:

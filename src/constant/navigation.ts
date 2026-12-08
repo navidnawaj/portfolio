@@ -63,13 +63,6 @@ export const mainNav: NavItem[] = [
 
 export const moreNav: NavItem[] = [
   {
-    label: "Bookmarks",
-    href: "/bookmarks",
-    type: "route",
-    icons: FaFolderOpen,
-    shortcut: "a",
-  },
-  {
     label: "Recommendations",
     href: "/recommendations",
     type: "route",

@@ -44,16 +44,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
     {
-      url: `${BASE_URL}/bookmarks`,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${BASE_URL}/license`,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
       url: `${BASE_URL}/privacy`,
       changeFrequency: "yearly",
       priority: 0.3,
