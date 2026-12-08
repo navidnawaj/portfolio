@@ -133,9 +133,9 @@ export interface TopBannerProps {
 }
 
 const DEFAULT_TOP_TEXT =
-    "Everyone is building a version of themselves to be seen.";
+    "Treating client deadlines like speedruns.";
 const DEFAULT_MAIN_TEXT =
-    "I am building the version that refuses to be seen and still wins.";
+    "Zero bugs, pixel-perfect, unfair advantage.";
 
 export const TopBanner: React.FC<TopBannerProps> = ({
     className,
