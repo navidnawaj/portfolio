@@ -10,6 +10,7 @@ import {
   getWebSiteJsonLd,
 } from "@/constant";
 import { JsonLd } from "@/components/common";
+import { ThemeProvider } from "@/components/common/ThemeProvider";
 import { Analytics } from "@vercel/analytics/next";
 
 export const viewport: Viewport = {
@@ -111,6 +112,7 @@ export default function MainLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={cn(
         "h-full",
         "antialiased",
@@ -123,7 +125,7 @@ export default function MainLayout({
       <head>
         <JsonLd data={globalJsonLd} />
       </head>
-      {children}
+      <ThemeProvider>{children}</ThemeProvider>
       <Analytics />
     </html>
   );

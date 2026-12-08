@@ -8,6 +8,7 @@ import React, {
     useCallback,
 } from "react";
 import dynamic from "next/dynamic";
+import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
 
 const AeroShards = dynamic(() => import("@/components/bg/AeroShards"), {
@@ -148,6 +149,8 @@ export const TopBanner: React.FC<TopBannerProps> = ({
     accentColor = "#a1a1aa",
 }) => {
     const [gpuFailed, setGpuFailed] = useState(false);
+    const { resolvedTheme } = useTheme();
+    const isLight = resolvedTheme === "light";
 
     return (
         <div
@@ -161,8 +164,9 @@ export const TopBanner: React.FC<TopBannerProps> = ({
             <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
                 {!gpuFailed ? (
                     <AeroShards
-                        shardColor="#a1a1aa"
-                        accentColor="#e4e4e7"
+                        shardColor={isLight ? "#52525b" : "#a1a1aa"}
+                        accentColor={isLight ? "#27272a" : "#e4e4e7"}
+                        lightMode={isLight}
                         placement="full"
                         material="glass"
                         markers="none"

@@ -49,7 +49,7 @@ export const NavbarClient = ({
                 alt={`${PERSONAL_INFO.firstName} logo`}
                 width={90}
                 height={20}
-                className="h-5 w-auto"
+                className="h-5 w-auto invert dark:invert-0"
               />
             </Link>
 
