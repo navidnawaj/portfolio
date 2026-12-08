@@ -7,6 +7,7 @@ import {
   About,
   Skills,
   Experience,
+  Testimonials,
   Projects,
   Blogs,
   Contact,
@@ -38,6 +39,8 @@ export default function Home() {
       <ILove />
       <RepeatSeparator />
       <Experience />
+      <RepeatSeparator />
+      <Testimonials />
       <RepeatSeparator />
       <Skills />
       <RepeatSeparator />
