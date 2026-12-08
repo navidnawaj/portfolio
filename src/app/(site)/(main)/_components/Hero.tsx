@@ -22,7 +22,7 @@ const Hero = () => {
 
 const ImageDiv = () => {
   return (
-    <div className="shrink-0 rounded-xl border border-border p-1 bg-card/40">
+    <div className="relative shrink-0 rounded-xl border border-border p-1 bg-card/40">
       <div className="h-28 w-28 sm:h-32 sm:w-32 md:h-36 md:w-36 lg:h-40 lg:w-40 overflow-hidden rounded-lg border border-border bg-muted select-none">
         <Image
           src={PERSONAL_INFO.profile_image}
@@ -32,6 +32,33 @@ const ImageDiv = () => {
           priority
           className="h-full w-full object-cover"
         />
+      </div>
+
+      {/* Flag of Bangladesh */}
+      <div className="group absolute top-0 left-0 z-10">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          className="h-6 sm:h-7 w-auto"
+          shapeRendering="geometricPrecision"
+          viewBox="0 0 500 300"
+          role="img"
+          aria-label="Flag of Bangladesh"
+        >
+          <rect width="500" height="300" fill="#006A4E" />
+          <circle cx="225" cy="150" r="100" fill="#F42A41" />
+          <rect
+            fill="none"
+            stroke="#CCC"
+            strokeWidth="2"
+            x="1"
+            y="1"
+            width="498"
+            height="298"
+          />
+        </svg>
+        <span className="pointer-events-none absolute top-full left-0 mt-1.5 whitespace-nowrap rounded-md border border-border bg-popover px-2 py-0.5 font-mono text-xs text-popover-foreground opacity-0 shadow-md transition-opacity duration-150 group-hover:opacity-100">
+          I&apos;m from Bangladesh
+        </span>
       </div>
     </div>
   );

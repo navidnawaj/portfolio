@@ -4,11 +4,12 @@ import { useState, useCallback } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Search } from "lucide-react";
+import { FaGithub } from "react-icons/fa6";
 
 import { MobileNav } from "../misc/MobileNav";
 import { CommandMenu } from "@/components/misc/CommandMenu";
 import { Button } from "@/components/ui/button";
-import { PERSONAL_INFO, type NavItem } from "@/constant";
+import { PERSONAL_INFO, SITE_CONFIG, type NavItem } from "@/constant";
 import { useIsMac } from "@/hooks/useIsMac";
 import { useCommand } from "@/hooks/useCommand";
 
@@ -79,6 +80,27 @@ export const NavbarClient = ({
                 <Search className="size-3.5" />
                 <span>{isMac ? "⌘" : "Ctrl"} + K</span>
               </Button>
+
+              <div className="group relative">
+                <Button
+                  nativeButton={false}
+                  variant="ghost"
+                  size="icon-sm"
+                  render={
+                    <a
+                      href={SITE_CONFIG.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="GitHub"
+                    />
+                  }
+                >
+                  <FaGithub className="size-4" />
+                </Button>
+                <span className="pointer-events-none absolute top-full right-0 mt-2 whitespace-nowrap rounded-md border border-border bg-popover px-2.5 py-1 font-mono text-xs text-popover-foreground opacity-0 shadow-md transition-opacity duration-150 group-hover:opacity-100">
+                  Coding since 2019
+                </span>
+              </div>
             </div>
 
             <div className="md:hidden">

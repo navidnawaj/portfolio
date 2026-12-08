@@ -88,20 +88,11 @@ const Footer = () => {
               © {currentYear} {PERSONAL_INFO.name}.
             </p>
 
-            {/* 3 Nav Links */}
+            {/* Legal Nav Links */}
             <nav
               aria-label="Legal information"
               className="flex flex-wrap items-center gap-2.5 font-mono text-xs text-muted-foreground"
             >
-              <Link
-                href="/license"
-                className="rounded-sm transition-colors duration-150 hover:text-foreground hover:underline underline-offset-2 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-              >
-                License
-              </Link>
-              <span className="text-border select-none" aria-hidden="true">
-                |
-              </span>
               <Link
                 href="/privacy"
                 className="rounded-sm transition-colors duration-150 hover:text-foreground hover:underline underline-offset-2 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
