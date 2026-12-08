@@ -20,8 +20,8 @@ export const SOCIALS = [
   },
   {
     name: "LinkedIn",
-    handle: "navid-nawaj",
-    url: "https://linkedin.com/in/navid-nawaj",
+    handle: "navidnawaj",
+    url: "https://www.linkedin.com/in/navidnawaj/",
     icon: FaLinkedin,
     featured: true,
   },

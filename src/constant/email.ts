@@ -43,7 +43,7 @@ export const EMAIL_VARIABLES = {
     },
     {
       name: "LinkedIn",
-      url: "https://linkedin.com/in/navid-nawaj",
+      url: "https://www.linkedin.com/in/navidnawaj/",
     },
   ],
 };

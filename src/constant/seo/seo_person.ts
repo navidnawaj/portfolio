@@ -49,7 +49,7 @@ export const SEO_PERSON = {
   },
   sameAs: [
     "https://github.com/navidnawaj",
-    "https://linkedin.com/in/navid-nawaj",
+    "https://www.linkedin.com/in/navidnawaj/",
   ],
   knowsAbout: [
     "JavaScript & React",

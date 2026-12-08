@@ -29,7 +29,7 @@ export const SITE_CONFIG = {
   twitterCreator: "@navidnawaj",
   githubUsername: "navidnawaj",
   githubUrl: "https://github.com/navidnawaj",
-  linkedinUrl: "https://linkedin.com/in/navid-nawaj",
+  linkedinUrl: "https://www.linkedin.com/in/navidnawaj/",
   contactEmail: "contact@navidnawaj.com",
   secondaryEmail: "contact@navidnawaj.com",
   phone: "+880 1928502395",
