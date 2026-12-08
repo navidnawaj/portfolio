@@ -1,4 +1,5 @@
 import { Navbar, Footer } from "@/components/common";
+import { PullCordTheme } from "@/components/misc/PullCordTheme";
 
 export default function MainSiteLayout({
   children,
@@ -12,6 +13,7 @@ export default function MainSiteLayout({
         <main className="relative z-10 flex-1">{children}</main>
         <Footer />
       </div>
+      <PullCordTheme />
     </body>
   );
 }

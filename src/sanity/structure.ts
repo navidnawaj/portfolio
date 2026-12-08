@@ -3,7 +3,6 @@ import { DocumentTextIcon } from "@sanity/icons/DocumentText";
 import { RocketIcon } from "@sanity/icons/Rocket";
 import { LockIcon } from "@sanity/icons/Lock";
 import { JoystickIcon } from "@sanity/icons/Joystick";
-import { BookIcon } from "@sanity/icons/Book";
 import { StarIcon } from "@sanity/icons/Star";
 
 // https://www.sanity.io/docs/structure-builder-cheat-sheet
@@ -23,7 +22,6 @@ export const structure: StructureResolver = (S) =>
             .title("Recommendations")
             .items([
               S.documentTypeListItem("game").title("Games").icon(JoystickIcon),
-              S.documentTypeListItem("book").title("Books").icon(BookIcon),
             ]),
         ),
       // Automatically surface any other future document types at the root level
@@ -34,7 +32,6 @@ export const structure: StructureResolver = (S) =>
             "post",
             "secret",
             "game",
-            "book",
           ].includes(listItem.getId() || ""),
       ),
     ]);

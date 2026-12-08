@@ -1,7 +1,6 @@
 "use client";
 
 import { ThemeProvider as NextThemesProvider } from "next-themes";
-import { PullCordTheme } from "@/components/misc/PullCordTheme";
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
   return (
@@ -13,7 +12,6 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       storageKey="theme"
     >
       {children}
-      <PullCordTheme />
     </NextThemesProvider>
   );
 }
