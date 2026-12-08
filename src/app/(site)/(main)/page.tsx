@@ -5,12 +5,11 @@ import {
   Overview,
   SocialLinks,
   About,
-  Skills,
-  Experience,
   Testimonials,
+  Experience,
+  Skills,
   Projects,
   Blogs,
-  Contact,
 } from "./_components";
 
 import RepeatSeparator from "@/components/ui/repeat-separator";
@@ -35,17 +34,15 @@ export default function Home() {
       <RepeatSeparator />
       <About />
       <RepeatSeparator />
-      <Experience />
-      <RepeatSeparator />
       <Testimonials />
+      <RepeatSeparator />
+      <Experience />
       <RepeatSeparator />
       <Skills />
       <RepeatSeparator />
       <Projects />
       <RepeatSeparator />
       <Blogs />
-      <RepeatSeparator />
-      <Contact />
       <RepeatSeparator />
     </main>
   );
