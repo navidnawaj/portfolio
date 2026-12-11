@@ -57,7 +57,7 @@ export const PERSONAL_INFO = {
     },
   ],
 
-  profile_image: "/images/avatar.png",
+  profile_image: "/images/profile.jpg",
   profile_image_alt: "Navid Nawaj - Web Developer & ML Researcher",
 
   custom_roles: ["Web Developer", "Shopify Developer", "ML Researcher"],
