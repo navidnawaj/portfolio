@@ -53,7 +53,7 @@ export default function ResumePage() {
             <div className="flex min-w-0 items-center gap-2 font-mono text-xs text-muted-foreground">
               <FileText className="size-4 shrink-0 text-muted-foreground" />
               <span className="truncate font-medium text-foreground">
-                navid_nawaj_resume.pdf
+                Navid_Resume.pdf
               </span>
             </div>
 
@@ -64,7 +64,7 @@ export default function ResumePage() {
                 size="sm"
                 render={
                   <a
-                    href="/resume/navid_nawaj_resume.pdf"
+                    href="/resume/Navid_Resume.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                   />
@@ -81,8 +81,8 @@ export default function ResumePage() {
                 size="sm"
                 render={
                   <a
-                    href="/resume/navid_nawaj_resume.pdf"
-                    download="navid_nawaj_resume.pdf"
+                    href="/resume/Navid_Resume.pdf"
+                    download="Navid_Resume.pdf"
                   />
                 }
               >
@@ -95,10 +95,10 @@ export default function ResumePage() {
           {/* Resume Image Display */}
           <div className="relative w-full">
             <Image
-              src="/resume/navid_nawaj_resume.png"
+              src="/resume/Navid_Resume.png"
               alt="Navid Nawaj - Resume"
-              width={2481}
-              height={3509}
+              width={2381}
+              height={3368}
               priority
               className="h-auto w-full object-contain block select-none"
               sizes="(max-width: 768px) 100vw, 712px"
