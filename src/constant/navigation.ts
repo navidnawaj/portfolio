@@ -5,10 +5,10 @@ export type NavType = "anchor" | "route" | "external";
 import {
   FaHouse,
   FaBriefcase,
+  FaShopify,
   FaNewspaper,
   FaPhone,
   FaRegFileLines,
-  FaFolderOpen,
   FaStar,
 } from "react-icons/fa6";
 
@@ -35,6 +35,14 @@ export const mainNav: NavItem[] = [
     type: "route",
     icons: FaBriefcase,
     shortcut: "j",
+  },
+  {
+    label: "Shopify",
+    href: "/shopify",
+    type: "route",
+    icons: FaShopify,
+    shortcut: "s",
+    shift: true,
   },
   {
     label: "Blogs",

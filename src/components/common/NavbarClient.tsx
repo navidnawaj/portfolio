@@ -63,6 +63,13 @@ export const NavbarClient = ({
               </Link>
 
               <Link
+                href="/shopify"
+                className="rounded-sm font-para text-sm font-medium text-muted-foreground transition-colors duration-150 hover:text-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              >
+                Shopify
+              </Link>
+
+              <Link
                 href="/resume"
                 className="rounded-sm font-para text-sm font-medium text-muted-foreground transition-colors duration-150 hover:text-foreground focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               >

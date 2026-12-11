@@ -20,6 +20,7 @@ export function useCommand({ onCmdOpn }: UseCommandProps) {
       "0:j": () => router.push("/projects"),
       "0:w": () => router.push("/blogs"),
 
+      "1:s": () => router.push("/shopify"),
       "1:c": () => router.push("/contact"),
       "1:v": () => router.push("/resume"),
       "1:m": () => router.push("/recommendations"),
