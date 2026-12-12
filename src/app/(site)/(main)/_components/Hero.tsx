@@ -22,7 +22,7 @@ const Hero = () => {
 
 const ImageDiv = () => {
   return (
-    <div className="shrink-0 rounded-xl border border-border p-1 bg-card/40">
+    <div className="shrink-0 self-start rounded-xl border border-border p-1 bg-card/40">
       <div className="h-28 w-28 sm:h-32 sm:w-32 md:h-36 md:w-36 lg:h-40 lg:w-40 overflow-hidden rounded-lg border border-border bg-muted select-none">
         <Image
           src={PERSONAL_INFO.profile_image}
@@ -60,16 +60,16 @@ const RightCol = () => {
 
 const CTA = () => {
   return (
-    <div className="flex flex-row flex-wrap items-center justify-start gap-1.5 sm:gap-2">
+    <div className="flex flex-row flex-nowrap items-center justify-start gap-1.5 sm:gap-2">
       <Button
-        className="py-2"
+        className="h-8 px-2.5 text-xs whitespace-nowrap sm:h-9 sm:px-4 sm:text-sm"
         nativeButton={false}
         render={<Link href="/contact" />}
       >
         Contact Me
       </Button>
       <Button
-        className="py-2"
+        className="h-8 px-2.5 text-xs whitespace-nowrap sm:h-9 sm:px-4 sm:text-sm"
         variant="outline"
         nativeButton={false}
         render={<Link href="/resume" />}
