@@ -29,7 +29,7 @@ export const AnimatedRoles = ({ roles }: { roles: string[] }) => {
 
   return (
     <p
-      className={`text-base font-para text-muted-foreground transition-opacity duration-300 ease-in-out ${
+      className={`text-sm sm:text-base font-para text-muted-foreground transition-opacity duration-300 ease-in-out ${
         visible ? "opacity-100" : "opacity-0"
       }`}
     >
