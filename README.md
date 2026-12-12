@@ -2,6 +2,13 @@
 
 <div align="center">
 
+<a href="https://www.navidnawaj.com">
+  <img src="./public/images/social_card.png" alt="Navid Nawaj — Web Developer & ML Researcher" width="100%" />
+</a>
+
+<br />
+<br />
+
 [![Next.js](https://img.shields.io/badge/Next.js-16.3.5-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.2.8-blue?style=flat-square&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -23,7 +30,7 @@ Personal portfolio, project showcase, blog, and digital resume built with Next.j
 
 - **Modern Core:** Next.js 16 App Router with Turbopack and React 19.
 - **Interactive WebGPU Hero:** `AeroShards` glass shader background with mouse interaction, click pulse, and hold-to-gather physics via `vgpu`.
-- **Headless CMS:** Embedded Sanity Studio v6 at `/studio` for projects, blogs, bookmarks, books, and games.
+- **Headless CMS:** Embedded Sanity Studio v6 at `/studio` for projects, Shopify client work, blogs, client reviews, and games.
 - **Command Palette:** Keyboard-first navigation (`⌘K` / `Ctrl+K`) powered by `cmdk`.
 - **Contact Pipeline:** Transactional email API built with Resend and React Email, including MX validation and rate limiting.
 - **SEO & LLM Endpoints:** Dynamic JSON-LD structured data, XML sitemap, `robots.txt`, `/llms.txt`, and `/llms-full.txt`.
@@ -75,5 +82,5 @@ Visit [http://localhost:3000](http://localhost:3000).
 
 - Website: [https://navidnawaj.com](https://navidnawaj.com)
 - GitHub: [@navidnawaj](https://github.com/navidnawaj)
-- LinkedIn: [navid-nawaj](https://linkedin.com/in/navid-nawaj)
+- LinkedIn: [navidnawaj](https://www.linkedin.com/in/navidnawaj/)
 - Email: [contact@navidnawaj.com](mailto:contact@navidnawaj.com)

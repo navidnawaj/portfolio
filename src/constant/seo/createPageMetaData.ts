@@ -73,7 +73,7 @@ export function createPageMetadata(
         {
           url: ogImage,
           width: 1200,
-          height: 630,
+          height: 675,
           alt: ogImageAlt,
           type: "image/png",
         },

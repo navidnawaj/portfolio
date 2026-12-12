@@ -37,14 +37,6 @@ export const mainNav: NavItem[] = [
     shortcut: "j",
   },
   {
-    label: "Shopify",
-    href: "/shopify",
-    type: "route",
-    icons: FaShopify,
-    shortcut: "s",
-    shift: true,
-  },
-  {
     label: "Blogs",
     href: "/blogs",
     type: "route",
@@ -76,6 +68,17 @@ export const moreNav: NavItem[] = [
     type: "route",
     icons: FaStar,
     shortcut: "m",
+    shift: true,
+  },
+] satisfies NavItem[];
+
+export const commandOnlyNav: NavItem[] = [
+  {
+    label: "Shopify",
+    href: "/shopify",
+    type: "route",
+    icons: FaShopify,
+    shortcut: "s",
     shift: true,
   },
 ] satisfies NavItem[];

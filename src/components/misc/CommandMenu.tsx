@@ -19,6 +19,7 @@ import { FaRegFileLines, FaNewspaper, FaGamepad } from "react-icons/fa6";
 import {
   mainNav,
   moreNav,
+  commandOnlyNav,
   homeSections,
   recommendationsNav,
   type NavItem,
@@ -103,7 +104,7 @@ export const CommandMenu = ({
         <CommandSeparator />
 
         <CommandGroup heading="More">
-          {moreNav.map((item) => (
+          {[...moreNav, ...commandOnlyNav].map((item) => (
             <CommandItem
               onSelect={() => handleNavigate(item.href)}
               key={item.href}
