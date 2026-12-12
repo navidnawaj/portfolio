@@ -43,7 +43,7 @@ const RightCol = () => {
   return (
     <div className="flex flex-1 min-w-0 flex-col justify-between py-0.5 sm:py-1">
       <div className="flex flex-col gap-0.5 min-w-0">
-        <h1 className="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-foreground leading-tight truncate">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-foreground leading-tight truncate">
           {PERSONAL_INFO.name}
         </h1>
         <AnimatedRoles roles={PERSONAL_INFO.custom_roles} />
