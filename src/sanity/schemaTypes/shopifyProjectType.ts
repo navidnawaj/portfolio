@@ -14,6 +14,16 @@ export const shopifyProjectType = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
+      name: "slug",
+      title: "Slug",
+      type: "slug",
+      options: {
+        source: "title",
+        maxLength: 96,
+      },
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
       name: "storeUrl",
       title: "Live Store URL (Optional)",
       type: "url",
