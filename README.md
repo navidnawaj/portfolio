@@ -72,7 +72,7 @@ RESEND_API_KEY="re_your_resend_api_key"
 bun run dev
 ```
 
-Visit [http://localhost:3000](http://localhost:3000).
+Visit [https://navidnawaj.com/](https://navidnawaj.com/).
 
 ---
 
