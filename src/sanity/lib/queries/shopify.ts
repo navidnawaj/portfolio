@@ -6,8 +6,9 @@ import { imageFragment } from "./fragments";
 export interface SanityShopifyProject {
   _id: string;
   title: string;
-  storeUrl: string;
+  storeUrl?: string | null;
   image?: SanityProject["image"];
+  gallery?: SanityProject["image"][] | null;
   workType?: string[] | null;
   description?: string | null;
 }
@@ -18,6 +19,9 @@ export const SHOPIFY_PROJECTS_QUERY = defineQuery(
     title,
     storeUrl,
     image {
+      ${imageFragment}
+    },
+    gallery[] {
       ${imageFragment}
     },
     workType,

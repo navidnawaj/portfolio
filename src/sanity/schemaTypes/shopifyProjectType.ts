@@ -15,23 +15,43 @@ export const shopifyProjectType = defineType({
     }),
     defineField({
       name: "storeUrl",
-      title: "Live Store URL",
+      title: "Live Store URL (Optional)",
       type: "url",
+      description: "Leave blank if the store is no longer live.",
       validation: (rule) =>
-        rule
-          .required()
-          .uri({ scheme: ["http", "https"] }),
+        rule.uri({ scheme: ["http", "https"] }),
     }),
     defineField({
       name: "image",
-      title: "Screenshot / Banner (16:9)",
+      title: "Cover Image / Banner (16:9)",
       type: "image",
+      description: "Primary thumbnail shown on the card.",
       options: { hotspot: true },
       fields: [
         defineField({
           name: "alt",
           title: "Alternative Text",
           type: "string",
+        }),
+      ],
+    }),
+    defineField({
+      name: "gallery",
+      title: "Custom Store Images / Screenshots",
+      type: "array",
+      description:
+        "Upload custom screenshots of the store (great for stores that are no longer live).",
+      of: [
+        defineArrayMember({
+          type: "image",
+          options: { hotspot: true },
+          fields: [
+            defineField({
+              name: "alt",
+              title: "Caption / Alt Text",
+              type: "string",
+            }),
+          ],
         }),
       ],
     }),
